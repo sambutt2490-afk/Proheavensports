@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>⚡ Exclusive Access - Don't Miss Out! ⚡</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom Keyframes for a pulsing background effect */
+        @keyframes pulse-gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* Apply the pulsing effect to the main container */
+        .animated-gradient {
+            background-size: 400% 400%;
+            animation: pulse-gradient 15s ease infinite;
+        }
+
+        /* Style for the button hover effect */
+        .social-button {
+            transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1), 0 1px 3px rgba(0, 0, 0, 0.08);
+        }
+        .social-button:hover {
+            transform: translateY(-4px) scale(1.02);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2), 0 6px 6px rgba(0, 0, 0, 0.15);
+        }
+    </style>
+    <!-- Customizing Tailwind config for a clean font and shadow -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-sans min-h-screen flex items-center justify-center p-4 bg-gray-900">
+
+    <!-- Main Container: Eye-catching gradient background -->
+    <div class="animated-gradient bg-gradient-to-r from-pink-600 via-purple-600 to-indigo-600 text-white w-full max-w-lg mx-auto rounded-3xl p-6 md:p-10 shadow-2xl border-4 border-yellow-300">
+
+        <!-- Header and Promotional Text -->
+        <header class="text-center mb-10">
+            <!-- Super strong, attention-grabbing headline -->
+            <h1 class="text-5xl md:text-6xl font-extrabold leading-tight tracking-tight mt-2 mb-4 drop-shadow-lg">
+                <span class="block animate-bounce text-yellow-300">💥 STOP SCROLLING!</span>
+                <span class="block text-white">Your VIP Access Starts Now.</span>
+            </h1>
+            <!-- Subtitle/Call to Action -->
+            <p class="text-lg md:text-xl font-medium text-purple-100 mt-4 px-2">
+                This is your one-time chance to unlock exclusive content, massive giveaways, and be the first to know the secrets!
+            </p>
+        </header>
+
+        <!-- Social Media Link Buttons -->
+        <main class="space-y-6">
+
+            <!-- Facebook Button (Proheaven Sports) -->
+            <a href="https://www.facebook.com/share/1CU6TNHi16/" target="_blank" class="social-button flex items-center justify-center w-full bg-blue-700 hover:bg-blue-800 text-white font-bold py-4 px-6 rounded-2xl text-xl uppercase tracking-wider transition duration-300 ease-in-out">
+                <!-- Facebook Icon SVG -->
+                <svg class="w-7 h-7 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-2c-1.396 0-1 1.059-1 2v1h3l-.423 3h-2.577v8h-4v-8h-2v-3h2v-2.19c0-2.427 1.492-3.66 3.687-3.66 1.054 0 2.285.193 2.285.193v3h-2z"/></svg>
+                JOIN PROHEAVEN ON FACEBOOK
+            </a>
+
+            <!-- Facebook Button (Promosphare hub) - Using a secondary blue color -->
+            <a href="https://www.facebook.com/share/1BwQG1hQti/" target="_blank" class="social-button flex items-center justify-center w-full bg-cyan-600 hover:bg-cyan-700 text-white font-bold py-4 px-6 rounded-2xl text-xl uppercase tracking-wider transition duration-300 ease-in-out">
+                <!-- Facebook Icon SVG -->
+                <svg class="w-7 h-7 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-3 7h-2c-1.396 0-1 1.059-1 2v1h3l-.423 3h-2.577v8h-4v-8h-2v-3h2v-2.19c0-2.427 1.492-3.66 3.687-3.66 1.054 0 2.285.193 2.285.193v3h-2z"/></svg>
+                CHECK OUT PROSPHERE HUB
+            </a>
+
+            <!-- Instagram Button (Proheaven Sports) -->
+            <a href="https://www.instagram.com/proheavensports?igsh=bmdhaWF3eWpmNWRo" target="_blank" class="social-button flex items-center justify-center w-full bg-pink-600 hover:bg-pink-700 text-white font-bold py-4 px-6 rounded-2xl text-xl uppercase tracking-wider transition duration-300 ease-in-out">
+                <!-- Instagram Icon SVG -->
+                <svg class="w-7 h-7 mr-3" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.645.069-4.849.069-3.205 0-3.584-.012-4.849-.069-3.252-.149-4.771-1.691-4.919-4.919-.058-1.265-.069-1.645-.069-4.849 0-3.204.012-3.584.069-4.849.149-3.225 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.204-6.795 2.652-7.001 7.001-.058 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.947.204 4.358 2.652 6.795 7.001 7.001 1.281.058 1.689.073 4.948.073 3.259 0 3.668-.014 4.947-.072 4.354-.204 6.791-2.652 7.001-7.001.058-1.281.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.204-4.359-2.649-6.795-7.001-7.001-1.279-.058-1.687-.073-4.947-.073zM12 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.162 6.162 6.162 6.162-2.759 6.162-6.162c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4s1.791-4 4-4 4 1.79 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.442.646-1.442 1.443s.646 1.443 1.442 1.443 1.443-.646 1.443-1.443c0-.796-.647-1.443-1.443-1.443z"/></svg>
+                FOLLOW PROHEAVEN INSTAGRAM
+            </a>
+        </main>
+
+        <!-- Footer / Guarantees -->
+        <footer class="text-center mt-10">
+            <p class="text-sm italic text-purple-200">
+                Tap the link and see why everyone is talking about this!
+            </p>
+            <p class="text-xs mt-1 text-purple-300">
+                (Seriously, you'll regret not clicking.)
+            </p>
+        </footer>
+
+    </div>
+</body>
+</html>
